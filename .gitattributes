@@ -1,1 +1,14 @@
+# Git LFS Configuration for Large Files
+# GeoJSON files (>50MB)
+*.geojson filter=lfs diff=lfs merge=lfs -text
+# Large JSON data files
+public/data/roads_data.json filter=lfs diff=lfs merge=lfs -text
+public/data/drains_data.json filter=lfs diff=lfs merge=lfs -text
+# CSV files
+*.csv filter=lfs diff=lfs merge=lfs -text
+# Specific large files
+data/geo/roads/all_roads.geojson filter=lfs diff=lfs merge=lfs -text
+data/geo/roads/central_delhi.geojson filter=lfs diff=lfs merge=lfs -text
+data/geo/roads/export*.geojson filter=lfs diff=lfs merge=lfs -text
+data/geo/drains/all_drains.geojson filter=lfs diff=lfs merge=lfs -text
 drains_data.json filter=lfs diff=lfs merge=lfs -text
