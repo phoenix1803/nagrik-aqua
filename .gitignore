@@ -48,3 +48,4 @@ drains_data.json
 waterlogging_final.csv
 *.geojson
 *.csv
+data/geo/roads/all_roads.geojson
