@@ -1,0 +1,42 @@
+[
+  {
+    "id": "REP-003",
+    "image": "/uploads/REP-003.jpg",
+    "coords": [
+      77.1129344,
+      28.737536
+    ],
+    "caption": "waterloggng",
+    "priority": "medium",
+    "linked_drains": [],
+    "created_at": "2026-01-11T18:47:29.740Z"
+  },
+  {
+    "id": "REP-002",
+    "image": "/uploads/REP-002.jpg",
+    "coords": [
+      77.1129344,
+      28.737536
+    ],
+    "caption": "waterlogging on road, no pot holes",
+    "priority": "medium",
+    "linked_drains": [],
+    "created_at": "2026-01-11T18:17:13.217Z"
+  },
+  {
+    "id": "REP-001",
+    "image": "/uploads/sample-water.jpg",
+    "coords": [
+      77.25749984285716,
+      28.583191667346934
+    ],
+    "caption": "Standing water near underpass, slow discharge observed.",
+    "priority": "high",
+    "linked_drains": [
+      "DRN-001"
+    ],
+    "created_at": "2025-06-02T08:30:00.000Z",
+    "notes": "Traffic flowing slowly; barricades needed.",
+    "traffic_issue": true
+  }
+]

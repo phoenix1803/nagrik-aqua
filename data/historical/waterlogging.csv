@@ -1,0 +1,6 @@
+date,ward,location,lat,lng,depth_cm,duration_hours,reported_by
+2024-07-12,Karol Bagh,DB Gupta Road,28.6461,77.1885,18,2.5,field
+2024-07-18,Patel Nagar,Jhandewalan Ext,28.6413,77.1989,12,1.2,public
+2024-08-03,Rajinder Nagar,Shankar Road,28.6398,77.1894,22,3.1,field
+2024-08-16,Chanakyapuri,Sardar Patel Marg,28.5972,77.1738,9,0.9,public
+2024-09-01,Minto Road,Minto Bridge,28.6366,77.2249,25,4.0,field

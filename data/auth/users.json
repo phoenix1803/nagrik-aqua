@@ -1,0 +1,14 @@
+[
+  {
+    "username": "ndmc_central",
+    "password": "test1234",
+    "role": "municipal",
+    "district": "Central Delhi"
+  },
+  {
+    "username": "admin_central",
+    "password": "admin1234",
+    "role": "central-admin",
+    "district": "All"
+  }
+]

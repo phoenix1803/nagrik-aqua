@@ -1,0 +1,317 @@
+[
+  {
+    "id": "DRN-001",
+    "name": "Drain Segment 1",
+    "coords": [
+      77.25749984285716,
+      28.583191667346934
+    ],
+    "priority": "high",
+    "confidence": "high",
+    "status": "active",
+    "ward": "Central Delhi",
+    "priority_reason": {
+      "distance_to_hotspot_m": 120,
+      "historical_frequency": 1,
+      "forecast_rain_mm": 32
+    },
+    "explanation": "Distance 120m, historical 1x, forecast 32.0mm",
+    "last_updated": "2025-06-01T10:00:00.000Z",
+    "resolution_verified": false,
+    "verification_method": null
+  },
+  {
+    "id": "DRN-002",
+    "name": "यमुना",
+    "coords": [
+      77.22428746335875,
+      28.777083674045798
+    ],
+    "priority": "medium",
+    "confidence": "medium",
+    "status": "under_observation",
+    "ward": "Central Delhi",
+    "priority_reason": {
+      "distance_to_hotspot_m": 142,
+      "historical_frequency": 2,
+      "forecast_rain_mm": 30.5
+    },
+    "explanation": "Distance 142m, historical 2x, forecast 30.5mm",
+    "last_updated": "2025-06-01T10:00:00.000Z",
+    "resolution_verified": false,
+    "verification_method": null
+  },
+  {
+    "id": "DRN-003",
+    "name": "Yamuna",
+    "coords": [
+      77.27092358831166,
+      28.611905474025967
+    ],
+    "priority": "low",
+    "confidence": "low",
+    "status": "resolved",
+    "ward": "Central Delhi",
+    "priority_reason": {
+      "distance_to_hotspot_m": 164,
+      "historical_frequency": 3,
+      "forecast_rain_mm": 29
+    },
+    "explanation": "Distance 164m, historical 3x, forecast 29.0mm",
+    "last_updated": "2025-06-01T10:00:00.000Z",
+    "resolution_verified": true,
+    "verification_method": "sensor"
+  },
+  {
+    "id": "DRN-004",
+    "name": "Drain Segment 4",
+    "coords": [
+      77.23534465714285,
+      28.591422599999998
+    ],
+    "priority": "high",
+    "confidence": "high",
+    "status": "active",
+    "ward": "Central Delhi",
+    "priority_reason": {
+      "distance_to_hotspot_m": 186,
+      "historical_frequency": 4,
+      "forecast_rain_mm": 27.5
+    },
+    "explanation": "Distance 186m, historical 4x, forecast 27.5mm",
+    "last_updated": "2025-06-01T10:00:00.000Z",
+    "resolution_verified": false,
+    "verification_method": null
+  },
+  {
+    "id": "DRN-005",
+    "name": "Drain Segment 5",
+    "coords": [
+      77.27399339285715,
+      28.58457945
+    ],
+    "priority": "medium",
+    "confidence": "medium",
+    "status": "under_observation",
+    "ward": "Central Delhi",
+    "priority_reason": {
+      "distance_to_hotspot_m": 208,
+      "historical_frequency": 5,
+      "forecast_rain_mm": 26
+    },
+    "explanation": "Distance 208m, historical 5x, forecast 26.0mm",
+    "last_updated": "2025-06-01T10:00:00.000Z",
+    "resolution_verified": false,
+    "verification_method": null
+  },
+  {
+    "id": "DRN-006",
+    "name": "Drain",
+    "coords": [
+      77.31505130789473,
+      28.563892676315792
+    ],
+    "priority": "low",
+    "confidence": "low",
+    "status": "resolved",
+    "ward": "Central Delhi",
+    "priority_reason": {
+      "distance_to_hotspot_m": 230,
+      "historical_frequency": 1,
+      "forecast_rain_mm": 24.5
+    },
+    "explanation": "Distance 230m, historical 1x, forecast 24.5mm",
+    "last_updated": "2025-06-01T10:00:00.000Z",
+    "resolution_verified": true,
+    "verification_method": "sensor"
+  },
+  {
+    "id": "DRN-007",
+    "name": "Drain Segment 7",
+    "coords": [
+      77.30575032307692,
+      28.55245774615385
+    ],
+    "priority": "high",
+    "confidence": "high",
+    "status": "active",
+    "ward": "Central Delhi",
+    "priority_reason": {
+      "distance_to_hotspot_m": 252,
+      "historical_frequency": 2,
+      "forecast_rain_mm": 23
+    },
+    "explanation": "Distance 252m, historical 2x, forecast 23.0mm",
+    "last_updated": "2025-06-01T10:00:00.000Z",
+    "resolution_verified": false,
+    "verification_method": null
+  },
+  {
+    "id": "DRN-008",
+    "name": "Drain Segment 8",
+    "coords": [
+      77.30788980000001,
+      28.56008292
+    ],
+    "priority": "medium",
+    "confidence": "medium",
+    "status": "under_observation",
+    "ward": "Central Delhi",
+    "priority_reason": {
+      "distance_to_hotspot_m": 274,
+      "historical_frequency": 3,
+      "forecast_rain_mm": 21.5
+    },
+    "explanation": "Distance 274m, historical 3x, forecast 21.5mm",
+    "last_updated": "2025-06-01T10:00:00.000Z",
+    "resolution_verified": false,
+    "verification_method": null
+  },
+  {
+    "id": "DRN-009",
+    "name": "Drain Segment 9",
+    "coords": [
+      77.30286989999999,
+      28.562936999999998
+    ],
+    "priority": "low",
+    "confidence": "low",
+    "status": "resolved",
+    "ward": "Central Delhi",
+    "priority_reason": {
+      "distance_to_hotspot_m": 296,
+      "historical_frequency": 4,
+      "forecast_rain_mm": 20
+    },
+    "explanation": "Distance 296m, historical 4x, forecast 20.0mm",
+    "last_updated": "2025-06-01T10:00:00.000Z",
+    "resolution_verified": true,
+    "verification_method": "sensor"
+  },
+  {
+    "id": "DRN-010",
+    "name": "Sahibi River",
+    "coords": [
+      77.04888379553073,
+      28.61176916201117
+    ],
+    "priority": "high",
+    "confidence": "high",
+    "status": "active",
+    "ward": "Central Delhi",
+    "priority_reason": {
+      "distance_to_hotspot_m": 318,
+      "historical_frequency": 5,
+      "forecast_rain_mm": 18.5
+    },
+    "explanation": "Distance 318m, historical 5x, forecast 18.5mm",
+    "last_updated": "2025-06-01T10:00:00.000Z",
+    "resolution_verified": false,
+    "verification_method": null
+  },
+  {
+    "id": "DRN-011",
+    "name": "Drain Segment 11",
+    "coords": [
+      77.10734242499998,
+      28.642045224999997
+    ],
+    "priority": "medium",
+    "confidence": "medium",
+    "status": "under_observation",
+    "ward": "Central Delhi",
+    "priority_reason": {
+      "distance_to_hotspot_m": 340,
+      "historical_frequency": 1,
+      "forecast_rain_mm": 17
+    },
+    "explanation": "Distance 340m, historical 1x, forecast 17.0mm",
+    "last_updated": "2025-06-01T10:00:00.000Z",
+    "resolution_verified": false,
+    "verification_method": null
+  },
+  {
+    "id": "DRN-012",
+    "name": "Drain Segment 12",
+    "coords": [
+      77.12481327500001,
+      28.657420575000003
+    ],
+    "priority": "low",
+    "confidence": "low",
+    "status": "resolved",
+    "ward": "Central Delhi",
+    "priority_reason": {
+      "distance_to_hotspot_m": 362,
+      "historical_frequency": 2,
+      "forecast_rain_mm": 15.5
+    },
+    "explanation": "Distance 362m, historical 2x, forecast 15.5mm",
+    "last_updated": "2025-06-01T10:00:00.000Z",
+    "resolution_verified": true,
+    "verification_method": "sensor"
+  },
+  {
+    "id": "DRN-013",
+    "name": "Drain Segment 13",
+    "coords": [
+      77.11206025454545,
+      28.6736234
+    ],
+    "priority": "high",
+    "confidence": "high",
+    "status": "active",
+    "ward": "Central Delhi",
+    "priority_reason": {
+      "distance_to_hotspot_m": 384,
+      "historical_frequency": 3,
+      "forecast_rain_mm": 14
+    },
+    "explanation": "Distance 384m, historical 3x, forecast 14.0mm",
+    "last_updated": "2025-06-01T10:00:00.000Z",
+    "resolution_verified": false,
+    "verification_method": null
+  },
+  {
+    "id": "DRN-014",
+    "name": "Drain Segment 14",
+    "coords": [
+      77.13563436666668,
+      28.664948699999997
+    ],
+    "priority": "medium",
+    "confidence": "medium",
+    "status": "under_observation",
+    "ward": "Central Delhi",
+    "priority_reason": {
+      "distance_to_hotspot_m": 406,
+      "historical_frequency": 4,
+      "forecast_rain_mm": 12.5
+    },
+    "explanation": "Distance 406m, historical 4x, forecast 12.5mm",
+    "last_updated": "2025-06-01T10:00:00.000Z",
+    "resolution_verified": false,
+    "verification_method": null
+  },
+  {
+    "id": "DRN-015",
+    "name": "Drain Segment 15",
+    "coords": [
+      77.14300444680853,
+      28.72127785904256
+    ],
+    "priority": "low",
+    "confidence": "low",
+    "status": "resolved",
+    "ward": "Central Delhi",
+    "priority_reason": {
+      "distance_to_hotspot_m": 428,
+      "historical_frequency": 5,
+      "forecast_rain_mm": 11
+    },
+    "explanation": "Distance 428m, historical 5x, forecast 11.0mm",
+    "last_updated": "2025-06-01T10:00:00.000Z",
+    "resolution_verified": true,
+    "verification_method": "sensor"
+  }
+]

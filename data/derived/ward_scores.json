@@ -1,0 +1,26 @@
+[
+  {
+    "ward": "Karol Bagh",
+    "high_priority": 18,
+    "medium_priority": 11,
+    "low_priority": 6
+  },
+  {
+    "ward": "Chanakyapuri",
+    "high_priority": 9,
+    "medium_priority": 14,
+    "low_priority": 12
+  },
+  {
+    "ward": "Rajinder Nagar",
+    "high_priority": 12,
+    "medium_priority": 10,
+    "low_priority": 8
+  },
+  {
+    "ward": "Patel Nagar",
+    "high_priority": 15,
+    "medium_priority": 9,
+    "low_priority": 7
+  }
+]
