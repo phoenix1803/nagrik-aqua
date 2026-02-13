@@ -1,5 +1,113 @@
 [
   {
+    "id": "REP-007",
+    "image": "/uploads/REP-007.jpg",
+    "coords": [
+      77.2308992,
+      28.6130176
+    ],
+    "caption": "waterlogging",
+    "priority": "medium",
+    "linked_drains": [],
+    "created_at": "2026-01-16T14:47:03.439Z",
+    "nearest_road": "Main Road",
+    "nearby_drains": [
+      {
+        "id": "DRN-004",
+        "distance_m": 2440
+      },
+      {
+        "id": "DRN-003",
+        "distance_m": 3909
+      },
+      {
+        "id": "DRN-001",
+        "distance_m": 4212
+      }
+    ]
+  },
+  {
+    "id": "REP-006",
+    "image": "/uploads/REP-006.jpg",
+    "coords": [
+      77.2243456,
+      28.6261248
+    ],
+    "caption": "Waterlogging at intersection. Road depicted with blocked drainage. No potholes observed. Relatively clear water showing road markings.",
+    "priority": "medium",
+    "linked_drains": [],
+    "created_at": "2026-01-12T13:17:53.052Z",
+    "nearest_road": "Civic Centre Road",
+    "nearby_drains": [
+      {
+        "id": "DRN-004",
+        "distance_m": 4005
+      },
+      {
+        "id": "DRN-003",
+        "distance_m": 4814
+      },
+      {
+        "id": "DRN-001",
+        "distance_m": 5768
+      }
+    ]
+  },
+  {
+    "id": "REP-005",
+    "image": "/uploads/REP-005.jpg",
+    "coords": [
+      77.2308992,
+      28.6130176
+    ],
+    "caption": "Waterlogging observed at street level. Road depicted with significant water accumulation. No potholes visible. Relatively clear water with minor debris.",
+    "priority": "medium",
+    "linked_drains": [],
+    "created_at": "2026-01-12T06:27:28.362Z",
+    "nearest_road": "Main Road",
+    "nearby_drains": [
+      {
+        "id": "DRN-004",
+        "distance_m": 2440
+      },
+      {
+        "id": "DRN-003",
+        "distance_m": 3909
+      },
+      {
+        "id": "DRN-001",
+        "distance_m": 4212
+      }
+    ]
+  },
+  {
+    "id": "REP-004",
+    "image": "/uploads/REP-004.jpg",
+    "coords": [
+      77.21,
+      28.63
+    ],
+    "caption": "Waterlogging at intersection. Road depicted with blocked drainage. No potholes observed. Relatively clear water showing road markings.",
+    "priority": "medium",
+    "linked_drains": [],
+    "created_at": "2026-01-12T05:10:24.317Z",
+    "nearest_road": "Civic Centre Road",
+    "nearby_drains": [
+      {
+        "id": "DRN-004",
+        "distance_m": 4952
+      },
+      {
+        "id": "DRN-003",
+        "distance_m": 6278
+      },
+      {
+        "id": "DRN-001",
+        "distance_m": 6971
+      }
+    ]
+  },
+  {
     "id": "REP-003",
     "image": "/uploads/REP-003.jpg",
     "coords": [

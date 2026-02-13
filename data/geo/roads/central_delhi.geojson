@@ -1,0 +1,45 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Civic Centre Road",
+        "highway": "primary"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.2197,
+            28.6328
+          ],
+          [
+            77.2207,
+            28.6338
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "JLN Stadium Road",
+        "highway": "secondary"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            77.2197,
+            28.6328
+          ],
+          [
+            77.2187,
+            28.6318
+          ]
+        ]
+      }
+    }
+  ]
+}
